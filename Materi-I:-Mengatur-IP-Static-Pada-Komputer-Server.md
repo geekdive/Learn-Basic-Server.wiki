@@ -49,8 +49,18 @@ Selanjutnya adalah kita beralih ke file konfigurasi `resolv.conf` seperti pada c
 
 ![pic1](https://github.com/septiyadii/Course-of-Website/blob/master/img/updupgsistem/pic11.6.png)
 
+selanjutnya tinggal di `reboot` sistemnya agar sempurna `config`annya
 
+![pic1](https://github.com/septiyadii/Course-of-Website/blob/master/img/updupgsistem/pic11.7.png)
 
+selanjutnya apabila sudah di`reboot`, login ke sistem terlebih dahulu kemudian coba `ping google.com` / `ping 8.8.8.8`, kemudian cek IP sudah berubah menjadi `Static IP` seperti yang sudah kita buat atau kita setting sebelumnya.
 
-## Merubah IP Server Menjadi Static (Manual)
-Untuk merubah `IP Server` menjadi `Static` bisa kita lakukan dengan cara yaitu sebagai berikut, dan sebelum merubah IP alangkah lebih baik nya kita coba scan terlebih dahulu IP yang tersedia di dalam jaringan, pertama coba akses Google dan masukkan keyword download ip scanner for linux
+![pic1](https://github.com/septiyadii/Course-of-Website/blob/master/img/updupgsistem/pic12.png)
+
+![pic1](https://github.com/septiyadii/Course-of-Website/blob/master/img/updupgsistem/pic13.png)
+
+Done.
+
+## Tugas
+Setelah cara diatas coba lakukan download aplikasi VirtualBox dan kemudian menginstallnya, dan tuangkan ke dalam tulisan, tulisan boleh di simpan di WiKi atau Tulisan bentuk Softcopy dalam aplikasi Word.
+- Dikumpulkan Paling Lambat **Besok** Pada Jam Pertama Kelas
