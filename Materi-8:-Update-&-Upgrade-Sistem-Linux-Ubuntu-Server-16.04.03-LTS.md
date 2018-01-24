@@ -20,7 +20,7 @@ Langsung eksekusi untuk perintah `update` seperti berikut, nah jika pada awal ki
 
 ![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/updupgsistem/pic2.png)
 
-## Step 2: Update Sistem
+## Step 2: Upgrade Sistem
 > **septiyadii@webserver: $~** `sudo apt -y upgrade`
 
 Selanjutnya jika paket sudah kita dapatkan selanjutnya kita lansung upgrade paket yang ada didalam sistem dengan menajalankan `command` seperti diatas yaitu `upgrade`
