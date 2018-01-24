@@ -16,7 +16,7 @@ Nah sebelumnya juga temen-temen pasti melihat tampilan seperti dibawah ini
 
 ![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/updupgsistem/pic1.png)
 
-Langsung eksekusi untuk perintah `supdate`s seperti berikut, nah jika pada awal kita menggunakan command `sudo` maka sistem akan meminta memasukkan `password` untuk hak akses `root` installasi
+Langsung eksekusi untuk perintah `update` seperti berikut, nah jika pada awal kita menggunakan command `sudo` maka sistem akan meminta memasukkan `password` untuk hak akses `root` installasi
 
 ![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/updupgsistem/pic2.png)
 
