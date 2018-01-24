@@ -37,6 +37,10 @@ Dan dibawah ini adalah hasil akhir dari proses `upgrade`
 
 ![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/updupgsistem/pic6.png)
 
+Jika sudah langsung `reboot` sistem agar installasi paket berjalan dengan sempurna
+
+![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/updupgsistem/pic7.png)
+
 Done.
 
 ## Tugas
