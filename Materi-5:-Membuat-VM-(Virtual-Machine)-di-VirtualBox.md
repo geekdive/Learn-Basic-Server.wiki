@@ -2,7 +2,7 @@
 Pada step ini adalah membuat atau mempersiapkan VM (Vitual Machine) `OS Ubuntu Server 16.04.03 LTS` sesuai dengan kapasitas komputer `64bit or 32bit`, berikut adalah ulasannya:
 
 ## a. Buka VirtualBox
-Untuk tahapannya buka VirtualBox seperti pada gambar berikut:
+Untuk tahapannya buka `VirtualBox` seperti pada gambar berikut:
 
 ![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/vb/pic1.png)
 
@@ -17,7 +17,7 @@ Kemudian tentukan ukuran `RAM` dari VM yang akan di buat seperti dibawah ini:
 ![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/vb/pic3.png)
 
 ## d. Membuat Virtual HardDisc
-Nah karena kita membuat Virtual Komputer, dari mulai RAM, Hard Disc dan lain nya kita membutuhkan beberapa paket virtual, salah satunya adalah yang dibawah ini:
+Nah karena kita membuat `Virtual Komputer`, dari mulai `RAM, Hard Disc dan lain nya` kita membutuhkan beberapa paket `virtual`, salah satunya adalah yang dibawah ini:
 
 ![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/vb/pic4.png)
 
@@ -25,12 +25,12 @@ Pilih `VDI` (mode: Virtual)
 
 ![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/vb/pic5.png)
 
-Atur pengalokasian Hard Disk dengan `Dinamic` Location
+Atur pengalokasian `Hard Disk` dengan `Dinamic` Location
 
 ![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/vb/pic6.png)
 
 ## e. Re-Size ukuran Hard Disk dan Menentukan Lokasi penyimpanan VM
-Berikut adalah pengaturan uuran Hard Disk dan mengatur lokasi VM yaitu sebagai berikut:
+Berikut adalah `pengaturan ukuran Hard Disk` dan mengatur `lokasi VM` yaitu sebagai berikut:
 
 ![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/vb/pic7.1.png)
 
