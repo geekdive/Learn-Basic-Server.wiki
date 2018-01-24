@@ -32,7 +32,7 @@ Pada bagian ini kita akan dimintai persetujuan tekan tombol `Y` untuk menyetujui
 
 ![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/updupgsistem/pic5.png)
 
-Dan dibawah ini adalah hasil akhir dari proses Upgrade
+Dan dibawah ini adalah hasil akhir dari proses `upgrade`
 
 ![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/updupgsistem/pic6.png)
 
