@@ -10,8 +10,34 @@ Perlu diketahui bahwa `update sistem dan aplikasi` sangat penting untuk dilakuka
 ## Step 1: Update Sistem
 Untuk melakukan `Update Sistem` ini cukup dengan mengetikkan `command` di bawah ini:
 
-> septiyadii@webserver: $~ sudo apt -y update
+> **septiyadii@webserver: $~** `sudo apt -y update`
 
 Nah sebelumnya juga temen-temen pasti melihat tampilan seperti dibawah ini
 
 ![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/updupgsistem/pic1.png)
+
+Langsung eksekusi untuk perintah `supdate`s seperti berikut, nah jika pada awal kita menggunakan command `sudo` maka sistem akan meminta memasukkan `password` untuk hak akses `root` installasi
+
+![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/updupgsistem/pic2.png)
+
+> **septiyadii@webserver: $~** `sudo apt -y upgrade`
+
+Selanjutnya jika paket sudah kita dapatkan selanjutnya kita lansung upgrade paket yang ada didalam sistem dengan menajalankan `command` seperti diatas yaitu `upgrade`
+
+![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/updupgsistem/pic3.png)
+
+Pada bagian ini kita akan dimintai persetujuan tekan tombol `Y` untuk menyetujui dan menginstall atau memperbaharui paket yang ada di dalam sistem server kita, tunggu proses upgrade seperti dibawah 
+
+![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/updupgsistem/pic4.png)
+
+![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/updupgsistem/pic5.png)
+
+Dan dibawah ini adalah hasil akhir dari proses Upgrade
+
+![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/updupgsistem/pic6.png)
+
+Done.
+
+## Tugas
+Setelah cara diatas coba lakukan download aplikasi VirtualBox dan kemudian menginstallnya, dan tuangkan ke dalam tulisan, tulisan boleh di simpan di WiKi atau Tulisan bentuk Softcopy dalam aplikasi Word.
+- Dikumpulkan Paling Lambat **Besok** Pada Jam Pertama Kelas
