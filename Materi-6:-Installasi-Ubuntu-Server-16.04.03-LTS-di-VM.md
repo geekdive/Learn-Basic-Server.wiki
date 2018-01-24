@@ -2,7 +2,7 @@
 Setelah membuat VM (Virtual Machine) selanjutnya kita akan menginstall OS Ubuntu Server di VM yang sebelumnya sudah kita buat, berikut adalah ulasannya:
 
 ## a. Menajalankan VM
-Nah untuk menginstall OS Ubuntu Server, kita jalankan terlebih dahulu VM seperti berikut:
+Nah untuk menginstall OS Ubuntu Server, kita jalankan terlebih dahulu VM dan kemudian ikuti step by step installasiny seperti berikut:
 
 ![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/install-os/pic1.png)
 
