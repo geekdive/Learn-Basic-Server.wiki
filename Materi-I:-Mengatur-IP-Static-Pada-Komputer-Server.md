@@ -19,5 +19,9 @@ Kemudian misal pada komputer virtual yang sudah kita buat sebelumnya memiliki `I
 
 ![pic1](https://github.com/septiyadii/Course-of-Website/blob/master/img/updupgsistem/pic10.png)
 
+dan berikut adalah tampilan dimana ip masih DHCP or Dinamic atau juga bisa disebut set IP dengan mengikuti subnet yang router atur.
+
+![pic1](https://github.com/septiyadii/Course-of-Website/blob/master/img/updupgsistem/pic11.1.png)
+
 ## Merubah IP Server Menjadi Static (Manual)
 Untuk merubah `IP Server` menjadi `Static` bisa kita lakukan dengan cara yaitu sebagai berikut, dan sebelum merubah IP alangkah lebih baik nya kita coba scan terlebih dahulu IP yang tersedia di dalam jaringan, pertama coba akses Google dan masukkan keyword download ip scanner for linux
