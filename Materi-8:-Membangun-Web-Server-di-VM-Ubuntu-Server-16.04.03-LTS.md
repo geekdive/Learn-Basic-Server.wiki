@@ -13,4 +13,12 @@ Saya menjalankan semua langkah dalam tutorial ini dengan hak istimewa `root`, ja
 Saat ini ada `dua sistem database MySQL` yang banyak digunakan, server `MySQL` klasik yang dikembangkan oleh `Oracle` dan tersedia di `versi 5.7` sekarang dan garpu `MySQL` bernama `MariaDB` yang dikembangkan oleh pengembang asli `MySQL Monty Widenius`.
 
 Dalam hal ini  kita akan menggunakan versi `MySQL 5.7`, dan berikut ulasannya, pertama jalankan terlebih dahulu command seperti dibawah ini, untuk hak akses penuh atau root:
-> septiyadii@webserver: $~ `sudo su`
+
+> **septiyadii@webserver: $~** `sudo su`
+
+Setelah itu diminta memasukkan password, masukkan password untuk masuk kedalam mode `root`, Untuk menginstal `MySQL 5.7`, jalankan perintah dibawah ini
+
+> **root@webserver: $~** `apt-get -y install mysql-server mysql-client`
+
+Berikut adalah proses installasinya seperti pada gambar dibawah ini
+
