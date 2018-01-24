@@ -68,3 +68,4 @@ Tekan tombol `Y` untuk menyetujinya, dan akan memberikan pesan konfirmasi bahwa 
 Setelah itu langsung kita beranjak ke settingan atau konfigurasi untuk `hosts` pada direktory dan file `/etc/hosts`, dengan mengetikkan command seperti berikut **septiyadii@webserver: $~** `sudo nano /etc/hosts`:
 
 ![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/config-vm/pic13.png)
+
