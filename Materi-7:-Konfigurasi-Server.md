@@ -39,7 +39,7 @@ Dan berikut adalah command line sebagai panduang dasar penggunaan CLI:<br>
 
 **Note:** Jika beberapa command line tidak ada di sini namun digunakan, sisipkan dalam tulisan untuk melengkapi kekurangan.
 
-## Mengubah Nama Komputer (Hostname)
+## Mengubah Nama Komputer (Hostname) pada file `Hostname` **(/etc/hostname)**
 Selanjutnya kita coba ubah `nama komputer sever` yang sudah kita buat tadi, yaitu caranya sebagai berikut, sebelumnya untuk mengingatkan kembali ketika kita ingin mengubah nama komputer misal: septiyadii@`septiyadii` dan nama yang dibelakang adalah `Hostname komputer kita, dan nama yang didepan septiyadii@.. adalah `username`, sangat krusial apabila kita ingin mengubah usernamae, jadi abaikan apabila ingin merubah usernama, nah penting ketiaka membuat username di awal-awal installasi harus sesuai dengan keinginan, misal `webserver@septiyadii`, nah berikut adalah cara merubah `hostname` komputer kita:
 
 Pertama kita coba masuk ke file konfigurasi hostname seperti dibawah ini<br>
@@ -65,4 +65,6 @@ Tekan tombol `Y` untuk menyetujinya, dan akan memberikan pesan konfirmasi bahwa 
 
 ![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/config-vm/pic11.png)
 
-Setelah itu langsung di `reboot` systemnya, dan berikut 
+Setelah itu langsung kita beranjak ke settingan atau konfigurasi untuk `hosts` pada direktory dan file `/etc/hosts`, dengan mengetikkan command seperti berikut **septiyadii@webserver: $~** `sudo nano /etc/hosts`:
+
+![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/config-vm/pic13.png)
