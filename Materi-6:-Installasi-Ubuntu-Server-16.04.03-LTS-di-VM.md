@@ -66,6 +66,30 @@ Selanjutnya kita akan mengatur Hostname dari komputer kita, nah untuk memahami p
 
 ![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/install-os/pic12.png)
 
+![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/install-os/pic13.png)
+
+![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/install-os/pic14.png)
+
+![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/install-os/pic15.png)
+
+![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/install-os/pic16.png)
+
+![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/install-os/pic17.png)
+
+![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/install-os/pic18.png)
+
+![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/install-os/pic19.png)
+
+![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/install-os/pic20.png)
+
+![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/install-os/pic21.png)
+
+![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/install-os/pic22.png)
+
+![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/install-os/pic23.png)
+
+![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/install-os/pic24.png)
+
 Done.
 
 ## Tugas
