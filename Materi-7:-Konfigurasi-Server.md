@@ -65,7 +65,44 @@ Tekan tombol `Y` untuk menyetujinya, dan akan memberikan pesan konfirmasi bahwa 
 
 ![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/config-vm/pic11.png)
 
-Setelah itu langsung kita beranjak ke settingan atau konfigurasi untuk `hosts` pada direktory dan file `/etc/hosts`, dengan mengetikkan command seperti berikut **septiyadii@webserver: $~** `sudo nano /etc/hosts`:
+Setelah itu langsung kita beranjak ke settingan atau konfigurasi untuk `hosts` pada direktory dan file `/etc/hosts`, dengan mengetikkan command seperti berikut **septiyadii@webserver: $~** `sudo nano /etc/hosts`, nah mungkin ada pertanyaan, `kenapa kok di file ini perlu di setting juga`, jadi intinya `hostname` ini akan bekerja pada sistem server yang sudah kita buat tadi, `jika salah satu di ubah dan yang **lainnya** tidak di rubah` maka proses sistem yang mungkin akan kita `eksekusi` akan mengalami `error` jadi `2 file` ini harus di ubah, dan ke-2 file ini nama `hostname` **harus** sama misalkan `webserver`:
 
 ![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/config-vm/pic13.png)
 
+![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/config-vm/pic14.png)
+
+dan ini di konfigurasi `hostname`
+
+![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/config-vm/pic6.png)
+
+![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/config-vm/pic11.png)
+
+Dan berikut ini didalam file konfigurasi `/etc/hosts`, dan ini sebelum dirubah, karena pada saat pembuatan awal nama komputer server kita adalah `septiyadii`, dan berikut:
+
+![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/config-vm/pic14.png)
+
+Dibawah ini gambar dimana `hostname` sudah dirubah menjadi `webserver`
+
+![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/config-vm/pic15.png)
+
+Kemudian tekan tombol kombinasi `CTRL+X` untuk `menyimpan` sekaligus `keluar` dari `editor nano` kemudian akan muncul seperti berikut. 
+
+![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/config-vm/pic16.png)
+
+Lalu kemudian tekan tombol `Y` untuk menyetujui dan menyimpan editan file
+
+![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/config-vm/pic17.png)
+
+Lalu reboot sistem komputer server seperti command di bawah ini
+
+![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/config-vm/pic18.png)
+
+dan berikut adalah hasil konfigurasinya
+
+![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/config-vm/pic19.png)
+
+Done.
+
+## Tugas
+Setelah cara diatas coba lakukan download aplikasi VirtualBox dan kemudian menginstallnya, dan tuangkan ke dalam tulisan, tulisan boleh di simpan di WiKi atau Tulisan bentuk Softcopy dalam aplikasi Word.
+- Dikumpulkan Paling Lambat **Besok** Pada Jam Pertama Kelas
