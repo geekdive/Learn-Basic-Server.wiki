@@ -1,1 +1,1 @@
-Copyright 2017 Membangun Web Server SMK Rabbaanii RPL. All right reserved.
+Copyright 2018 © Asep Septiadi. All right reserved.
