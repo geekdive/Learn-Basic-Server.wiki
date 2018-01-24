@@ -9,6 +9,8 @@ Selanjutnya buka browser dengan mengetikkan keyword `Download Ubuntu Server Arch
 ## b. Pilih OS Server untuk di Download
 Berikut adalah tampilan dimana kita akan memilih OS Ubuntu Server yang akan di Download:
 
+![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/this.png)
+
 ![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/waitdownloadus.png)
 
 ## c. Hasil Download
