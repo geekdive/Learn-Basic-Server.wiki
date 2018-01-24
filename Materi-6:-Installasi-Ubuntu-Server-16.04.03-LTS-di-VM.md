@@ -46,9 +46,13 @@ Selanjutnya kita akan mengatur Hostname dari komputer kita, nah untuk memahami p
 
 ![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/install-os/pic8.png)
 
+Pada step buat `username` dari komputer server kita
+
 ![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/install-os/pic8.1.png)
 
 ![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/install-os/pic8.2.png)
+
+Disini kita diminta untuk membuat `password` untuk `username` yang sudah kita buat tadi, ikut seperti pada gambar berikut:
 
 ![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/install-os/pic8.3.png)
 
@@ -56,11 +60,19 @@ Selanjutnya kita akan mengatur Hostname dari komputer kita, nah untuk memahami p
 
 ![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/install-os/pic9.png)
 
+Nah disini kita akan mengatur jam sesuai dengan daerah kita 
+
 ![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/install-os/pic10.png)
+
+Pada bagian ini kita akan mengatur partisi untuk installasi OS Ubuntu Server kita, pilih `Guide - use entire disk`
 
 ![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/install-os/pic11.png)
 
+Pilih disk partisi yang sudah kita buat tadi diawal yang ukurannya 10GB, kemudian tekan `Enter`
+
 ![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/install-os/pic11.1.png)
+
+Pada bagian ini komputer sudah secara `otomatis` membuatkan `2 partisi` khusus yang `default` yaitu `2 buah`, 1 buah untuk `swap`, dan `1 buah` lagi untuk posisi `root`, atau tempat dimana `sistem komputer kita diinstallkan`.
 
 ![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/install-os/pic11.2.png)
 
@@ -68,15 +80,23 @@ Selanjutnya kita akan mengatur Hostname dari komputer kita, nah untuk memahami p
 
 ![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/install-os/pic13.png)
 
+Pada bagian ini pilih continue, pada bagian ini untuk pengaturan `HTTP proxy` kita tidak perlu, dan tekan `Enter`
+
 ![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/install-os/pic14.png)
 
 ![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/install-os/pic15.png)
 
+Pilih yang bagian `automaticaly updates`
+
 ![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/install-os/pic16.png)
+
+Pada bagian ini pilih paket yang sudah `default`, lalu klik `Continue`
 
 ![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/install-os/pic17.png)
 
 ![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/install-os/pic18.png)
+
+Di bagian ini apakah kita ingin menginstallkan `GRUB`? nah GRUB ini berfungsi `untuk memilih OS yang akan kita gunakan`, seperti layaknya `windows`, yang ada pilihan `apakah kita ingin masuk ke mode Windows XP, atau 7` misalkan, nah GRUB Kurang lebih seperti itu fungsinya.
 
 ![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/install-os/pic19.png)
 
@@ -84,9 +104,13 @@ Selanjutnya kita akan mengatur Hostname dari komputer kita, nah untuk memahami p
 
 ![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/install-os/pic21.png)
 
+Pada bagian ini klik `Continue` untuk `finishing`
+
 ![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/install-os/pic22.png)
 
 ![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/install-os/pic23.png)
+
+Dan berikut adalah VM server yang sudah kita buat sebelumnya
 
 ![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/install-os/pic24.png)
 
