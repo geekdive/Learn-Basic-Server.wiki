@@ -19,9 +19,38 @@ Kemudian misal pada komputer virtual yang sudah kita buat sebelumnya memiliki `I
 
 ![pic1](https://github.com/septiyadii/Course-of-Website/blob/master/img/updupgsistem/pic10.png)
 
-dan berikut adalah tampilan dimana ip masih DHCP or Dinamic atau juga bisa disebut set IP dengan mengikuti subnet yang router atur.
+## Setting File **`interfaces`**
+
+dan berikut adalah tampilan dimana ip masih `DHCP or Dinamic` atau juga bisa disebut set `IP` dengan `mengikuti subnet` yang router atur. pada settingan ini kita cukup masuk ke file konfigurasi seperti `command` dibawah ini:
+
+> **septiyadii@webserver: $~**`sudo nano /etc/network/interfaces`
+
+![pic1](https://github.com/septiyadii/Course-of-Website/blob/master/img/updupgsistem/pic11.png)
 
 ![pic1](https://github.com/septiyadii/Course-of-Website/blob/master/img/updupgsistem/pic11.1.png)
+
+pada bagian ini ip kita setting ip menjadi `static`, atau kita atur menjadi ip yang ditentukan sendiri oleh kita. pada settingan ini kita cukup masuk ke file konfigurasi seperti `command` dibawah ini:
+
+![pic1](https://github.com/septiyadii/Course-of-Website/blob/master/img/updupgsistem/pic11.2.png)
+
+untuk men-`Save` sama seperti sebelumnya di `ke-2 file` ini dengan menekan `tobol kombinasi CTRL+X`
+
+![pic1](https://github.com/septiyadii/Course-of-Website/blob/master/img/updupgsistem/pic11.3.png)
+
+kemudian menekan tombol `Y` untuk menyetuji `penyimpanan dan langsung keluar` setelah men-`save file edit dari editor nano`. Tekan `Enter` untuk menyetujui.
+
+## Setting File **`resolv.conf`**
+
+Selanjutnya adalah kita beralih ke file konfigurasi `resolv.conf` seperti pada command di bawah ini
+
+> **septiyadii@webserver: $~**`sudo nano /etc/resolv.conf`
+
+![pic1](https://github.com/septiyadii/Course-of-Website/blob/master/img/updupgsistem/pic11.5.png)
+
+![pic1](https://github.com/septiyadii/Course-of-Website/blob/master/img/updupgsistem/pic11.6.png)
+
+
+
 
 ## Merubah IP Server Menjadi Static (Manual)
 Untuk merubah `IP Server` menjadi `Static` bisa kita lakukan dengan cara yaitu sebagai berikut, dan sebelum merubah IP alangkah lebih baik nya kita coba scan terlebih dahulu IP yang tersedia di dalam jaringan, pertama coba akses Google dan masukkan keyword download ip scanner for linux
