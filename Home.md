@@ -9,3 +9,6 @@ Materi Pertemuan Ke-8 `Rabu, 24 Januari 2018` - Persiapan Membangun Web Server L
 - [Materi 4: Download OS Ubuntu Server 16.04.03 LTS](https://github.com/septiyadii/Course-of-Website/wiki/Materi-4:-Download-OS-Ubuntu-Server-16.04.03-LTS)
 - [Materi 5: Membuat VM (Virtual Machine) di VirtualBox](https://github.com/septiyadii/Course-of-Website/wiki/Materi-5:-Membuat-VM-(Virtual-Machine)-di-VirtualBox)
 - [Materi 6: Installasi Ubuntu Server 16.04.03 LTS di VM](https://github.com/septiyadii/Course-of-Website/wiki/Materi-6:-Installasi-Ubuntu-Server-16.04.03-LTS-di-VM)
+- [Materi 7: Konfigurasi Server](https://github.com/septiyadii/Course-of-Website/wiki/Materi-7:-Konfigurasi-Server)
+
+Materi Pertemuan Ke-9 `Kamis, 26 Januari 2018` - Membangun Web Server LAMP (Linux, Apache2, MySQL & phpMyAdmin) di VM (Virtual Machine)
