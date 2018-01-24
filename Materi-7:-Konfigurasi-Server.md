@@ -40,5 +40,29 @@ Dan berikut adalah command line sebagai panduang dasar penggunaan CLI:<br>
 **Note:** Jika beberapa command line tidak ada di sini namun digunakan, sisipkan dalam tulisan untuk melengkapi kekurangan.
 
 ## Mengubah Nama Komputer (Hostname)
-Selanjutnya kita coba ubah `nama komputer sever` yang sudah kita buat tadi, yaitu caranya sebagai berikut, sebelumnya untuk mengingatkan kembali ketika kita ingin mengubah nama komputer misal: septiyadii@`septiyadii` dan nama yang dibelakang adalah 'Hostname komputer kita, dan nama yang didepan septiyadii@.. adalah `username`, sangat krusial apabila kita ingin mengubah usernamae, jadi abaikan apabila ingin merubah usernama, nah penting ketiaka membuat username di awal-awal installasi harus sesuai dengan keinginan, misal `webserver@septiyadii`, nah berikut adalah cara merubah 'hostname' komputer kita:
+Selanjutnya kita coba ubah `nama komputer sever` yang sudah kita buat tadi, yaitu caranya sebagai berikut, sebelumnya untuk mengingatkan kembali ketika kita ingin mengubah nama komputer misal: septiyadii@`septiyadii` dan nama yang dibelakang adalah `Hostname komputer kita, dan nama yang didepan septiyadii@.. adalah `username`, sangat krusial apabila kita ingin mengubah usernamae, jadi abaikan apabila ingin merubah usernama, nah penting ketiaka membuat username di awal-awal installasi harus sesuai dengan keinginan, misal `webserver@septiyadii`, nah berikut adalah cara merubah `hostname` komputer kita:
 
+Pertama kita coba masuk ke file konfigurasi hostname seperti dibawah ini<br>
+**septiyadii@webserver: $~** `sudo nano /etc/hostname`
+ 
+![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/config-vm/pic6.png)
+
+Yang artinya dimana kita coba menjalankan dan `mengedit file hostname` di dalam `editor nano` dengan hak akses `administrator/root`, berikut dibawah ini adalah ketika kita sudah masuk kedalam `editor nano`
+
+![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/config-vm/pic7.png)
+
+Kemudian coba rubah namanya misalkan `webserver` seperti gambar dibawah ini
+
+![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/config-vm/pic8.png)
+
+Jika sudah tekan tombol kombinasi `CTRL+X` untuk menyimpan file yang sudah kita `edit` tadi, seperti tampak di bawah ini akan muncul pemberitahuan apakah ingin di simpan atau tidak editan tersebut
+
+![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/config-vm/pic9.png)
+
+Tekan tombol `Y` untuk menyetujinya, dan akan memberikan pesan konfirmasi bahwa file yang diedit tadi disimpan di alamat direktori tersebut `File Name to Write: /etc/hostname`, Tekan `Enter` Untuk `menyimpan` dan langsung `keluar` dari editor `nano`:
+
+![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/config-vm/pic10.png)
+
+![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/config-vm/pic11.png)
+
+Setelah itu langsung di `reboot` systemnya, dan berikut 
