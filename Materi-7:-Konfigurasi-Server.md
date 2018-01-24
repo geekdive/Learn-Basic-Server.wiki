@@ -10,6 +10,9 @@ Setelah masuk ke dalam mode `Setting` kemudian pilih Tab `Network` kemudian pada
 
 ![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/config-vm/pic2.png)
 
-Nah kemudian pada bagian `Permiscuous mode:` pilih `Allow All`
+Nah kemudian pada bagian `Permiscuous mode:` pilih `Allow All`, Jika sudah klik OK, dan coba Jalankan ulang VM.
 
 ![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/config-vm/pic3.png)
+
+Dan berikut adalah sebelum Settingan Network VM di rubah
+
