@@ -1,3 +1,4 @@
+<kbd>[Kembali Ke Halaman Utama WiKi](https://github.com/septiyadii/Course-of-Website/wiki)</kbd>
 # Menambah, Menghapus, Mengedit File dengan Remote FTP
 Pada step ini kita akan belajar bagaimana mengedit, menambahkan, menghapus, file yang ada di server dengan meremote file tersebut, berikut ulasannya:
 
@@ -29,3 +30,9 @@ Untuk membuat folder sama saja ketika kita membuat folder didalam file exploler,
 dan berikut adalah hasil pembuatan file dan folder yang sudah ada, sepert di tampilkan pada gambar berikut:
 
 ![](https://github.com/septiyadii/Course-of-Website/blob/master/img/create/pic2.png)
+
+Done.
+
+## Tugas
+Setelah cara diatas coba lakukan download aplikasinya dan kemudian menginstallnya, dan tuangkan ke dalam tulisan, tulisan boleh di simpan di WiKi atau Tulisan bentuk Softcopy dalam aplikasi Word.
+- Dikumpulkan Paling Lambat **Besok** Pada Jam Pertama Kelas
