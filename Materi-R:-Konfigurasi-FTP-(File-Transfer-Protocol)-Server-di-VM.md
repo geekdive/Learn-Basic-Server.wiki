@@ -99,6 +99,10 @@ dan dibawah ini kita coba akses melalui browser dan hasilnya tampil.
 
 ![pic1](https://github.com/septiyadii/Course-of-Website/blob/master/img/configftp/pic16.png)
 
+dan dibawah ini kita coba akses melalui FTP Client, berikut tampilannya.
+
+![pic1](https://github.com/septiyadii/Course-of-Website/blob/master/img/configftp/pic17.png)
+
 Done.
 
 ## Tugas
