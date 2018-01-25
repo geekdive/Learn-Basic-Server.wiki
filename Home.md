@@ -22,7 +22,7 @@ Materi Pertemuan Ke-9 `Kamis, 25 Januari 2018` - Membangun Web Server LAMP (Linu
 Materi Pertemuan Ke-10 `Jum'at, 26 Januari 2018` - Pemrograman Website HTML + (Bonus CSS) Dasar
 - [Materi 14: Mengelola, Mengunduh dan Mentransfer File ke Server](https://github.com/septiyadii/Course-of-Website/wiki/Materi-N:-Mengelola,-Mengunduh-dan-Mentransfer-File-ke-Server)
 - [Materi 15: Installasi FileZilla sebagai FTP Client](https://github.com/septiyadii/Course-of-Website/wiki/Materi-O:-Installasi-FileZilla-di-Linux)
-- [Materi 16: Installasi Brackets Editor sebagai Editor Text Untuk Membangun Aplikasi Mobile]()
+- [Materi 16: Installasi Visual Studio Code for Linux sebagai Pengelola sourcecode dari file Website]()
 - [Materi 17: Installasi Web Server]()
 - [Materi 15: Installasi FTP Server di VM]()
 - [Materi 15: Membuat User untuk FTP (File Transfer Protocol) Akses Untuk User]()
