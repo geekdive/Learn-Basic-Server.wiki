@@ -1,3 +1,4 @@
+[Kembali Ke Halaman Utama WiKi](https://github.com/septiyadii/Course-of-Website/wiki)
 # Bagaimana Menemukan IP Kosong?
 Untuk merubah `IP Server` menjadi `Static` bisa kita lakukan dengan cara pada `Materi I`, dan sebelum merubah `IP` alangkah lebih baik nya kita coba `scan` terlebih dahulu IP yang `tersedia` di dalam `jaringan`, pertama coba akses Google dan masukkan keyword `download ip scanner for linux`:
 
