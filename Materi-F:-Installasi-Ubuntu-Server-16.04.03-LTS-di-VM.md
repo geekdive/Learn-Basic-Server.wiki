@@ -1,4 +1,4 @@
-[Kembali Ke Halaman Utama WiKi](https://github.com/septiyadii/Course-of-Website/wiki)
+<kbd>[Kembali Ke Halaman Utama WiKi](https://github.com/septiyadii/Course-of-Website/wiki)</kbd>
 # Installasi Ubuntu Server 16.04.03 LTS di VM
 Setelah membuat `VM (Virtual Machine)` selanjutnya kita akan menginstall `OS Ubuntu Server` di `VM` yang sebelumnya sudah kita buat, berikut adalah ulasannya:
 
