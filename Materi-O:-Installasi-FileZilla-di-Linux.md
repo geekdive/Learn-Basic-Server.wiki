@@ -28,6 +28,12 @@ Setelah installasi selesai, dan kita anggap kita semua sudah mendownload dan men
 
 ![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/filezilla/pic4.png)
 
+![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/filezilla/pic5.png)
+
+dibawah ini perlu diketahui Host: adalah `IP` dari `VM` yang akan kita `remote`, Username, Password & Port: adalah `username`, `passwrod` ataupun `port` dari VM yang akan kita `remote` pula
+
+![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/filezilla/pic6.png)
+
 Done.
 
 ## Tugas
