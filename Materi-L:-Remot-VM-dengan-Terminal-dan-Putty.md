@@ -1,3 +1,4 @@
+[Kembali Ke Halaman Utama WiKi](https://github.com/septiyadii/Course-of-Website/wiki)
 # Mengakses VM untuk Memudahkan Konfigurasi
 Jika dalam VM tidak bisa di `Copy` maupun di `Paste` ketika mengambil `source` atau `command`, nah salah satu caranya adalah dengan me`remote` VM dengan `Terminal`, `Putty` atau sejenisnya. Sebelumnya apa sih itu remote, nah dibawah ini akan dijelaskan apa itu remote.
 
