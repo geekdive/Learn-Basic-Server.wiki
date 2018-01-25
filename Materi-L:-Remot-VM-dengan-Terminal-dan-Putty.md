@@ -25,3 +25,38 @@ Sudah di ketahui dalam hal ini **komputer server** dengan profile sebagai beriku
 ![pic1](https://github.com/septiyadii/Course-of-Website/blob/master/img/ssh/pic1.png)
 
 Untuk Melihat Installasi SSH Server [Disini](https://github.com/septiyadii/Course-of-Website/wiki/Materi-M:-Menginstall-Paket-SSH-Server-pada-VM-Web-Server).
+
+Untuk Komputer Host/Laptop Utama dengan profile sebagai berikut:
+- IP Address: `192.168.2.8`
+
+![pic5](https://github.com/septiyadii/Course-of-Website/blob/master/img/ssh/pic5.png)
+
+Sebelum meremote dengan menggunakan terminal di Linux keturunan debian khususnya kita perlu meng`install` `openssh-client` untuk dapat mengakses server
+
+![pic5](https://github.com/septiyadii/Course-of-Website/blob/master/img/ssh/pic6.png)
+
+![pic5](https://github.com/septiyadii/Course-of-Website/blob/master/img/ssh/pic7.png)
+
+Selanjutnya untuk meremote server yaitu dengan menggunakan command seperti berikut:<br>
+> **septiyadii@webserver: $~** `ssh -l septiyadii 192.168.2.40`
+
+![remote](https://github.com/septiyadii/Course-of-Website/blob/master/img/ssh/remotessh.png)
+
+kemudian ketik `YES` untuk menimpan sertifikat `SSH` sebagai `client` dari server yang kita akses disetujui, dan dibawah  ini gambar dimana kita akan diminta untuk memasukan password untuk mengakses server tersebut.
+
+![remote](https://github.com/septiyadii/Course-of-Website/blob/master/img/ssh/sshpass.png)
+
+dan berikut hasilnya
+
+![remote](https://github.com/septiyadii/Course-of-Website/blob/master/img/ssh/pic8.png)
+
+dan untuk memastikan apakah benar VM yang kita tuju sudah ter-remote dan masuk kedalam sistem, adalah dengan mengecek IP VM tersebut dan berikut:
+
+
+![remote](https://github.com/septiyadii/Course-of-Website/blob/master/img/ssh/ipserver.png)
+
+Done.
+
+## Tugas
+Setelah cara diatas coba lakukan download aplikasi VirtualBox dan kemudian menginstallnya, dan tuangkan ke dalam tulisan, tulisan boleh di simpan di WiKi atau Tulisan bentuk Softcopy dalam aplikasi Word.
+- Dikumpulkan Paling Lambat **Besok** Pada Jam Pertama Kelas
