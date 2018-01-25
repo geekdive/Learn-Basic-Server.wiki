@@ -118,5 +118,5 @@ Dan berikut adalah VM server yang sudah kita buat sebelumnya
 Done.
 
 ## Tugas
-Setelah cara diatas coba lakukan download aplikasi VirtualBox dan kemudian menginstallnya, dan tuangkan ke dalam tulisan, tulisan boleh di simpan di WiKi atau Tulisan bentuk Softcopy dalam aplikasi Word.
+Setelah cara diatas coba lakukan download aplikasi dan kemudian menginstallnya, dan tuangkan ke dalam tulisan, tulisan boleh di simpan di WiKi, Website atau Tulisan bentuk Softcopy dalam aplikasi Word.
 - Dikumpulkan Paling Lambat **Besok** Pada Jam Pertama Kelas
