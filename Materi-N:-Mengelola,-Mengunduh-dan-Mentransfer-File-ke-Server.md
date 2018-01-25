@@ -16,6 +16,11 @@ Selanjutnya adalah persiapan membangun website, berikut beberapa tools untuk men
 
 Diatas adalah schema dari pembuatan jaringan yang sedang kita fokuskan untuk memabangun aplikasi website sederhana.
 
+## Paket Tools Yang Harus Ada
+- Install `FileZilla` for Linux
+- Install Brackets for Linux
+- Install Web Server on VM
+- Install FTP Server di VM dan FTP Client di Komputer User
 
 Done.
 
