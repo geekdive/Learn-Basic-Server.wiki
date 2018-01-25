@@ -16,7 +16,7 @@ Materi Pertemuan Ke-9 `Kamis, 25 Januari 2018` - Membangun Web Server LAMP (Linu
 - [Materi 9: Mengatur IP Static Pada Komputer Server](https://github.com/septiyadii/Course-of-Website/wiki/Materi-I:-Mengatur-IP-Static-Pada-Komputer-Server)
 - [Materi 10: Scanning IP pada Jalur Jaringan](https://github.com/septiyadii/Course-of-Website/wiki/Materi-J:-Scanning-IP-pada-Jalur-Jaringan)
 - [Materi 11: Membangun Web Server di VM Ubuntu Server 16.04.03 LTS](https://github.com/septiyadii/Course-of-Website/wiki/Materi-K:-Membangun-Web-Server-di-VM-Ubuntu-Server-16.04.03-LTS)
-- [Materi 12: Remote VM dengan Terminal dan Putty](https://github.com/septiyadii/Course-of-Website/wiki/Materi-L:-Remot-VM-dengan-Terminal-dan-Putty)
+- [Materi 12: Remote VM dengan Terminal dan Putty](https://github.com/septiyadii/Course-of-Website/wiki/Materi-L:-Remote-VM-dengan-Terminal-dan-Putty)
 - [Materi 13: Menginstall Paket SSH Server pada VM Web Server](https://github.com/septiyadii/Course-of-Website/wiki/Materi-M:-Menginstall-Paket-SSH-Server-pada-VM-Web-Server)
 
 Materi Pertemuan Ke-10 `Jum'at, 26 Januari 2018` - Pemrograman Website HTML + (Bonus CSS) Dasar
