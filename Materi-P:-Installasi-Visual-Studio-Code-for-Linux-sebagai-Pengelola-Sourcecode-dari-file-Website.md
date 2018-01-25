@@ -33,10 +33,16 @@ jika installasi selesai kemudian telusuri aplikasi pada sistem komputer kita, di
 
 dan berikut adalah tampilan dari Visual Studio Code yang sudah terinstall dan tampak seperti gambar dibawah ini
 
+**Tema Light**
+
 ![url](https://github.com/septiyadii/Course-of-Website/blob/master/img/vsc/pic7.png)
+
+**Tema Colorize**
+
+![url](https://github.com/septiyadii/Course-of-Website/blob/master/img/vsc/pic.png)
 
 Done.
 
 ## Tugas
-Setelah cara diatas coba lakukan download aplikasi VirtualBox dan kemudian menginstallnya, dan tuangkan ke dalam tulisan, tulisan boleh di simpan di WiKi atau Tulisan bentuk Softcopy dalam aplikasi Word.
+Setelah cara diatas coba lakukan download aplikasi dan kemudian menginstallnya, dan tuangkan ke dalam tulisan, tulisan boleh di simpan di WiKi, Website atau Tulisan bentuk Softcopy dalam aplikasi Word.
 - Dikumpulkan Paling Lambat **Besok** Pada Jam Pertama Kelas
