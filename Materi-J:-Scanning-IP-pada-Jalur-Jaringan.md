@@ -22,3 +22,15 @@ dan pada gambar diatas adalah cara menginstall IP Scanner dengan menggunakan ter
 > **septiyadi@resolver: $~** `sudo dpkg -i ipscan_3.5.2_amd64.deb`
 
 dan kemudian coba cari pada sistem dengan mencarinya di sistem aplikasi seperti berikut:
+
+![pic1](https://github.com/septiyadii/Course-of-Website/blob/master/img/updupgsistem/pice.png)
+
+![pic1](https://github.com/septiyadii/Course-of-Website/blob/master/img/updupgsistem/picf.png)
+
+Perlu diketahui IP Scanner mengidentifikasi yang `masih kosong/masih` bisa digunakan apabila warna bulatan pada `IP berwarna MERAH`, jika `IP sudah di gunakan maka warna akan berubah menjadi UNGU`
+
+Done.
+
+## Tugas
+Setelah cara diatas coba lakukan download aplikasi VirtualBox dan kemudian menginstallnya, dan tuangkan ke dalam tulisan, tulisan boleh di simpan di WiKi atau Tulisan bentuk Softcopy dalam aplikasi Word.
+- Dikumpulkan Paling Lambat **Besok** Pada Jam Pertama Kelas
