@@ -1,4 +1,4 @@
-[Kembali Ke Halaman Utama WiKi](https://github.com/septiyadii/Course-of-Website/wiki)
+<kbd>[Kembali Ke Halaman Utama WiKi](https://github.com/septiyadii/Course-of-Website/wiki)</kbd>
 # Membangun Web Server di VM Ubuntu Server 16.04.03 LTS
 `LAMP` adalah kependekan dari `Linux, Apache, MySQL, PHP`. Tutorial ini `menunjukkan bagaimana Anda dapat menginstal server web Apache di server Ubuntu 16.04 LTS (Xenial Xerus)` dengan dukungan `PHP 7 (mod_php)` dan `MySQL / MariaD`B dan bagaimana `men-setup` sertifikat `SSL` dengan Let's encrypt. Selain itu, saya akan menginstal `PHPMyAdmin` agar `administrasi MySQL` lebih mudah. Penyiapan `LAMP` adalah basis yang tepat untuk sistem `CMS populer` seperti `Joomla, Wordpress atau Drupal`.
 
