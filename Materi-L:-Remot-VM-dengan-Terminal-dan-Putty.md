@@ -31,6 +31,7 @@ Untuk Komputer Host/Laptop Utama dengan profile sebagai berikut:
 
 ![pic5](https://github.com/septiyadii/Course-of-Website/blob/master/img/ssh/pic5.png)
 
+## Remote VM dengan Terminal dengan SSH
 Sebelum meremote dengan menggunakan terminal di Linux keturunan debian khususnya kita perlu meng`install` `openssh-client` untuk dapat mengakses server
 
 ![pic5](https://github.com/septiyadii/Course-of-Website/blob/master/img/ssh/pic6.png)
@@ -52,8 +53,51 @@ dan berikut hasilnya
 
 dan untuk memastikan apakah benar VM yang kita tuju sudah ter-remote dan masuk kedalam sistem, adalah dengan mengecek IP VM tersebut dan berikut:
 
-
 ![remote](https://github.com/septiyadii/Course-of-Website/blob/master/img/ssh/ipserver.png)
+
+## Remote VM dengan Putty
+Putty adalah software remote console/ terminal yang digunakan untuk buat remote connection komputer melalui Port SSH atau sebagainya.
+
+Sumber: [http://www.reaperz.net](http://www.reaperz.net/2013/05/apa-itu-putty-dan-kegunaannya.html)
+
+Sebelumnya kita coba download terlebih dahulu Putty untuk OS yang digunakan disini saya menggunakan OS Linux, yaitu sebagai berikut:
+
+![remote](https://github.com/septiyadii/Course-of-Website/blob/master/img/putty/pic1.png)
+
+Kemudian kita akan langsung diarahkan ke website resmi `Putty`, lalu scroll sedikit kebawah
+
+![remote](https://github.com/septiyadii/Course-of-Website/blob/master/img/putty/pic2.png)
+
+Lalu pada bagian ini kita akan menginstall paket `Putty` dan `Putty-Tools`<br>
+> **septiyadii@webserver: $~** `sudo apt -y install putty putty-tools`
+
+![remote](https://github.com/septiyadii/Course-of-Website/blob/master/img/putty/pic3.png)
+
+![remote](https://github.com/septiyadii/Course-of-Website/blob/master/img/putty/pic4.png)
+
+Jika sudah selesai kemudian selanjutnya adalah mencari aplikasi di komputer kita seperti berikut:
+
+![remote](https://github.com/septiyadii/Course-of-Website/blob/master/img/putty/pic5.png)
+
+Jika sudah maka tampak seperti berikut: dan patut di perhatikan yang akan kita gunakan untuk komunikasi server menggunakan `SSH`, `Hostnmae` diisi dengan `IP`, untuk `Port` biarkan `default` yaitu `22`, kemudian untuk menyiman session beri nama session sesuai dengan kebutuhan disini saya beri nama `VM (praktikum-webserver)`
+
+![remote](https://github.com/septiyadii/Course-of-Website/blob/master/img/putty/pic6.png)
+
+Jika sudah tekan Open kemudian akan menampilkan informasi persetujuan untuk mengakses server, pilih `Accept` untuk menyetujuinya.
+
+![remote](https://github.com/septiyadii/Course-of-Website/blob/master/img/putty/pic7.png)
+
+Kemudian masukkan **Username:** `septiyadii`, dan **Password:** `*********`
+
+![remote](https://github.com/septiyadii/Course-of-Website/blob/master/img/putty/pic8.png)
+
+dan dibawah ini hasil dari remote yang berhasil dilakukan
+
+![remote](https://github.com/septiyadii/Course-of-Website/blob/master/img/putty/pic9.png)
+
+Kemudian cek IP dengan **ifconfig** seperti dibawah ini
+
+![remote](https://github.com/septiyadii/Course-of-Website/blob/master/img/putty/pic10.png)
 
 Done.
 
