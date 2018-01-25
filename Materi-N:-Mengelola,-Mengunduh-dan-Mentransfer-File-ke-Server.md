@@ -18,9 +18,9 @@ Diatas adalah schema dari pembuatan jaringan yang sedang kita fokuskan untuk mem
 
 ## Paket Tools Yang Harus Ada
 - Install `FileZilla` for Linux
-- Install Brackets for Linux
-- Install Web Server on VM
-- Install FTP Server di VM dan FTP Client di Komputer User
+- Install `Brackets` for Linux
+- Install `Web Server` on VM
+- Install `FTP Server` di VM dan `FTP Client` di Komputer User
 
 Done.
 
