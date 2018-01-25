@@ -1,3 +1,4 @@
+[Kembali Ke Halaman Utama WiKi](https://github.com/septiyadii/Course-of-Website/wiki)
 # Mengunduh OS Ubuntu Server 16.04.03 LTS
 Pada step ini adalah `OS Ubuntu Server 16.04.03 LTS` sesuai dengan kapasitas komputer `64bit or 32bit`, kali ini saya akan mendownload dengan architektur 64bit. berikut adalah ulasannya:
 
