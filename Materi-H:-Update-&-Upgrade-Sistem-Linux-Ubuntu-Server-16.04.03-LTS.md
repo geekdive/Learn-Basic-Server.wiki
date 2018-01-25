@@ -1,4 +1,4 @@
-[Kembali Ke Halaman Utama WiKi](https://github.com/septiyadii/Course-of-Website/wiki)
+<kbd>[Kembali Ke Halaman Utama WiKi](https://github.com/septiyadii/Course-of-Website/wiki)</kbd>
 # Update & Upgrade Sistem Linux Ubuntu Server 16.04.03 LTS
 Pada kesempatan kali ini saya akan menjelaskan salah satu `langkah penting` yang harus dilakukan `setelah install Ubuntu`, yakni cara `update system dan update aplikasi di Ubuntu`. `Update sistem` yang dimaksud **bukanlah** update sistem `operasi secara keseluruhan`, melainkan hanya `update inti sistem (kernel)` serta seluruh aplikasi yang terinstall.
 
