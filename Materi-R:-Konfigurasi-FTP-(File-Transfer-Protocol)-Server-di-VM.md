@@ -95,6 +95,10 @@ Diakhir pada bagian ini kita coba akses menggunakan `file exploler`, cara mengak
 
 ![pic1](https://github.com/septiyadii/Course-of-Website/blob/master/img/configftp/pic15.png)
 
+dan dibawah ini kita coba akses melalui browser dan hasilnya tampil.
+
+![pic1](https://github.com/septiyadii/Course-of-Website/blob/master/img/configftp/pic16.png)
+
 Done.
 
 ## Tugas
