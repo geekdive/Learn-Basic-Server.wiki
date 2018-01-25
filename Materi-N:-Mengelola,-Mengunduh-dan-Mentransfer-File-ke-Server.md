@@ -1,4 +1,3 @@
-
 <kbd>[Kembali Ke Halaman Utama WiKi](https://github.com/septiyadii/Course-of-Website/wiki)</kbd>
 # Mengelola, Mengunduh dan Mentransfer File
 Pada dasarnya komputer itu bisa saling terhubung satu dengan yang lainnya nah apabila dalam kehidupan nyata kita ibaratkan seperti manusia yang saling berhubungan berbagi hal dan juga bisa saling berkomunikasi, nah di dalam teknologi komputer untuk komunikasi khususnya dalam hal ini adalah berbagi file, mengunduh, dan mengelola file yaitu `FTP (File Transfer Protocol)` adalah `Protokol` pengiriman berkas (`bahasa Inggris`: `File Transfer Protocol`) adalah sebuah` protokol Internet` yang berjalan di dalam `lapisan aplikasi yang merupakan standar` untuk `pengiriman` berkas (file) komputer `antar mesin-mesin` dalam sebuah `Antarjaringan`.
