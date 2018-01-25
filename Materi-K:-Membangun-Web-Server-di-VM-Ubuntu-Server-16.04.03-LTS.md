@@ -271,6 +271,8 @@ Kemudian tinggal di coba masuk ke website `https://192.168.2.230/phpmyadmin/` da
 
 ![pic4](https://github.com/septiyadii/Course-of-Website/blob/master/img/webserver/pic25.png)
 
+Untuk Username: `root` dan Password: `[password-ketika-installasi-mysql]`
+
 ![pic4](https://github.com/septiyadii/Course-of-Website/blob/master/img/webserver/pic26.png)
 
 Done.
