@@ -1,3 +1,4 @@
+[Kembali Ke Halaman Utama WiKi](https://github.com/septiyadii/Course-of-Website/wiki)
 # Prepare Praktikum Membangun Web Server
 Setelah kita mengetahui apa itu webserver selanjutnya di materi ke-2 ini kita akan langsung mempersiapkan peralatan yang diperlukan untuk praktikum nanti didepan.
 
