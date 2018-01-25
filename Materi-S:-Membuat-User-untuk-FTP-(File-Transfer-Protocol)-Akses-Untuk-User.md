@@ -5,6 +5,7 @@ Seperti yang kita sadari, Anda berada di direktori home `default` untuk pengguna
 ## Membuat User Baru untuk Akses FTP Server Kita
 Oke sudah dibahas diatas, bahwa untuk alasan keamanan kita perlu membuat user baru untuk mengakses folder yang sudah dibuat dan di konfigurasi sebelumya, langsung saja misalkan kita akan membuat user dengan nama **general_user** untuk membuat user tersebut kita perlu mengeksekusi command seperti dibawah ini:
 
+### 1. Buat User Baru
 ```
 septiyadii@webserver:~$ sudo adduser general_user
 perl: warning: Setting locale failed.
@@ -42,7 +43,7 @@ Enter the new value, or press ENTER for the default
 Is the information correct? [Y/n] y
 septiyadii@webserver:~$
 ```
-
+### 2. Membuat Folder untuk Tujuan Akses dari User Baru
 Kemudian kita akan mengarahkan ke folder dimana user berada seperti pada **command** berikut:
 
 ```
@@ -64,6 +65,7 @@ septiyadii@webserver:/home/general_user$ tree
 septiyadii@webserver:/home/general_user$ 
 ```
 
+### 3. Mengkonfigurasi Arah Direktory Default File proftpd.conf
 kemudian pada settingan `proftpd.conf` atur dan arahkan ke folder `/home/general_user/praktikumWEB/` seperti berikut:
 
 > **septiyadii@webserver:~$ **`sudo nano /etc/proftpd/proftpd.conf`
@@ -76,9 +78,34 @@ Jika sudah kemudian restart service proftpd dengan `command` seperti berikut:
 
 > **septiyadii@webserver:~$ **`sudo service proftpd [start|stop|restart|status]`
 
-Untuk mengecek dan mengetes bisa kita lakukan seperti dibawah ini, sebelumnya coba beri kan hak akses terhadap folder yang akan dituju dengan command seperti berikut:
+### 4. Coba Akses dengan File Exploler
+Untuk mengecek dan mengetes bisa kita lakukan seperti dibawah ini, sebelumnya coba beri kan hak akses terhadap folder yang akan dituju dengan command seperti berikut, pada bagian ini ketikkan command dibawah ini:
+
+> `ftp://ip-tujuan` kemudian tekan tombol **Connect**
+
+![](https://github.com/septiyadii/Course-of-Website/blob/master/img/usercreate/pic3.png)
+
+Pada bagian ini masukkan `Username & Password` lalu pilih centang `Forget password immediately`
+
+![](https://github.com/septiyadii/Course-of-Website/blob/master/img/usercreate/pic4.png)
+
+Berikut adalah hasil dari akses atau remote folder dengan FTP 
+
+![](https://github.com/septiyadii/Course-of-Website/blob/master/img/usercreate/pic5.png)
+
+Kemudian coba buat folder seperti dibawah ini
+
+![](https://github.com/septiyadii/Course-of-Website/blob/master/img/usercreate/pic6.png)
+
+Dan dibawah ini adalah hasilnya
+
+![](https://github.com/septiyadii/Course-of-Website/blob/master/img/usercreate/pic8.png)
 
 > **septiyadii@webserver:~$** `sudo chmod 777 /home/general_user/praktikumWEB/`
+
+Untuk memastikan lihat struktru directory nya, jika belum menginstall tree program ketik dan exekusi command dibawah ini:
+
+> **septiyadii@webserver:~$ ** `sudo apt -y install tree`
 
 ```
 septiyadii@webserver:~$ tree /home/general_user/
@@ -92,3 +119,8 @@ septiyadii@webserver:~$ tree /home/general_user/
 5 directories, 0 files
 septiyadii@webserver:~$ 
 ```
+Done.
+
+## Tugas
+Setelah cara diatas coba lakukan download aplikasi dan kemudian menginstallnya, dan tuangkan ke dalam tulisan, tulisan boleh di simpan di WiKi, Website atau Tulisan bentuk Softcopy dalam aplikasi Word.
+- Dikumpulkan Paling Lambat **Besok** Pada Jam Pertama Kelas
