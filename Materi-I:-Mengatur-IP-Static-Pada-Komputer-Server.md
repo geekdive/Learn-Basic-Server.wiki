@@ -1,3 +1,4 @@
+[Kembali Ke Halaman Utama WiKi](https://github.com/septiyadii/Course-of-Website/wiki)
 # Apa itu IP Address?
 Dilansir dari situs resmi [WiKi](https://id.wikipedia.org/wiki/Alamat_IP) (`Internet Protocol Address` atau sering disingkat `IP`) adalah `deretan angka biner antara 32 bit sampai 128 bit` yang dipakai sebagai `alamat identifikasi` untuk `tiap komputer host` dalam `jaringan Internet`. Panjang dari angka ini adalah 32 bit (untuk IPv4 atau IP versi 4), dan 128 bit (untuk IPv6 atau IP versi 6) yang menunjukkan alamat dari komputer tersebut pada jaringan Internet berbasis TCP/IP.
 
