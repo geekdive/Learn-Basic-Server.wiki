@@ -14,6 +14,7 @@
 
 Sumber: [idcloudhost.com](https://idcloudhost.com/mengenal-apa-itu-ftp-server-dan-manfaatnya/)
 
+***Catatan:** `Sebelum menjalankan installasi pastikan komputer VM bisa di remote oleh komputer Host dan praktikum tersebut bisa menambah nilai`
 ## Installasi FTP Server di VM (Web Server)
 Untuk menginstall FTP Server alangkah lebih baiknya kita hidupkan terlebih dahulu Server VM yang akan kita installkan FTP, berikut tampilannya:
 
@@ -29,7 +30,9 @@ berikut proses installasinya dan tunggu installasi hingga selesai dilakukan
 
 ![pic1](https://github.com/septiyadii/Course-of-Website/blob/master/img/ftps/pic3.png)
 
-dibawah ini kita bisa melihat status dari `proftpd service` yang telah aktic
+dibawah ini kita bisa melihat status dari `proftpd service` yang telah aktif:
+
+> **septiyadii@webserver: $~** `sudo service proftd status`
 
 ![pic1](https://github.com/septiyadii/Course-of-Website/blob/master/img/ftps/pic4.png)
 
