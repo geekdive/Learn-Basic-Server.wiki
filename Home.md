@@ -11,7 +11,7 @@ Materi Pertemuan Ke-8 `Rabu, 24 Januari 2018` - Persiapan Membangun Web Server L
 - [Materi 6: Installasi Ubuntu Server 16.04.03 LTS di VM](https://github.com/septiyadii/Course-of-Website/wiki/Materi-F:-Installasi-Ubuntu-Server-16.04.03-LTS-di-VM)
 - [Materi 7: Konfigurasi Server](https://github.com/septiyadii/Course-of-Website/wiki/Materi-G:-Konfigurasi-Server)
 
-Materi Pertemuan Ke-9 `Kamis, 26 Januari 2018` - Membangun Web Server LAMP (Linux, Apache2, MySQL & phpMyAdmin) di VM (Virtual Machine)
+Materi Pertemuan Ke-9 `Kamis, 25 Januari 2018` - Membangun Web Server LAMP (Linux, Apache2, MySQL & phpMyAdmin) di VM (Virtual Machine)
 - [Materi 8: Update & Upgrade Sistem Linux Ubuntu Server 16.04.03 LTS](https://github.com/septiyadii/Course-of-Website/wiki/Materi-H:-Update-&-Upgrade-Sistem-Linux-Ubuntu-Server-16.04.03-LTS)
 - [Materi 9: Mengatur IP Static Pada Komputer Server](https://github.com/septiyadii/Course-of-Website/wiki/Materi-I:-Mengatur-IP-Static-Pada-Komputer-Server)
 - [Materi 10: Scanning IP pada Jalur Jaringan](https://github.com/septiyadii/Course-of-Website/wiki/Materi-J:-Scanning-IP-pada-Jalur-Jaringan)
