@@ -20,10 +20,6 @@ Materi Pertemuan Ke-9 `Kamis, 25 Januari 2018` - Membangun Web Server LAMP (Linu
 - [Materi 13: Menginstall Paket SSH Server pada VM Web Server](https://github.com/septiyadii/Course-of-Website/wiki/Materi-M:-Menginstall-Paket-SSH-Server-pada-VM-Web-Server)
 
 Materi Pertemuan Ke-10 `Jum'at, 26 Januari 2018` - Pemrograman Website HTML + (Bonus CSS) Dasar
-
-```java
-
-
 - [Materi 14: Mengelola, Mengunduh dan Mentransfer File ke Server](https://github.com/septiyadii/Course-of-Website/wiki/Materi-N:-Mengelola,-Mengunduh-dan-Mentransfer-File-ke-Server)
 - [Materi 15: Installasi FileZilla sebagai FTP Client]()
 - [Materi 16: Installasi Brackets Editor sebagai Editor Text Untuk Membangun Aplikasi Mobile]()
@@ -31,4 +27,3 @@ Materi Pertemuan Ke-10 `Jum'at, 26 Januari 2018` - Pemrograman Website HTML + (B
 - [Materi 15: Installasi FTP Server di VM]()
 - [Materi 15: Membuat User untuk FTP (File Transfer Protocol) Akses Untuk User]()
 - [Materi 15: Menambah, Menghapus]()
-```
