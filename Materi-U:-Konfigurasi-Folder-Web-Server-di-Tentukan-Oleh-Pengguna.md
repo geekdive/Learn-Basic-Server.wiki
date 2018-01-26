@@ -1,3 +1,4 @@
+<kbd>[Kembali Ke Halaman Utama WiKi](https://github.com/septiyadii/Course-of-Website/wiki)</kbd>
 # Konfigurasi Folder Web Server di Tentukan Oleh Pengguna
 Pada pembahasan kali ini akan dibahas cara mengarahkan `directory root web server default` yang berada di `/var/www/html/` bisa kita alihkan ke directory user yang sudah kita atur sebelumnya, misal: sebelumnya default root web server kita ada di folder tersebut jadi ketika kita membuat file project website, harus mengarah pada directory tersebut;
 
