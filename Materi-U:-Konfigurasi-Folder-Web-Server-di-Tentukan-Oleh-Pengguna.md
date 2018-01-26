@@ -130,3 +130,15 @@ Jan 26 07:50:52 webserver apache2[2039]:  * Starting Apache httpd web server apa
 Jan 26 07:50:53 webserver apache2[2039]: AH00558: apache2: Could not reliably de
 Jan 26 07:50:54 webserver apache2[2039]:  *
 ```
+
+![](https://github.com/septiyadii/Course-of-Website/blob/master/img/project/pic8.png)
+
+dan berikut adalah tampilanya setelah di atur dan dirubah `Directory Root` dari Web Server 
+
+![](https://github.com/septiyadii/Course-of-Website/blob/master/img/project/pic9.png)
+
+Done.
+
+## Tugas
+Setelah cara diatas coba lakukan download aplikasi dan kemudian menginstallnya, dan tuangkan ke dalam tulisan, tulisan boleh di simpan di WiKi, Website atau Tulisan bentuk Softcopy dalam aplikasi Word.
+- Dikumpulkan Paling Lambat **Besok** Pada Jam Pertama Kelas
