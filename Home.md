@@ -32,5 +32,5 @@ Materi Pertemuan Ke-10 `Senin, 29 Januari 2018` - Konfigurasi Tambahan
 - [Materi 23: Konfigurasi Folder Web Server di Tentukan Oleh Pengguna](https://github.com/septiyadii/Course-of-Website/wiki/Materi-U:-Konfigurasi-Folder-Web-Server-di-Tentukan-Oleh-Pengguna)
 - [Materi 21: Membuat User untuk FTP (File Transfer Protocol) Akses Untuk User](https://github.com/septiyadii/Course-of-Website/wiki/Materi-S:-Membuat-User-untuk-FTP-(File-Transfer-Protocol)-
 
-Materi Pertemuan Ke-11 `Selasa, 30 Januari 2018` - Pemrograman Website HTML + (Bonus CSS) Dasar [*SEDANG DIGARAP]
-- [Materi 24: Pemrograman Website: HTML Basic Support Praktikum](#)
+Materi Pertemuan Ke-11 `Selasa, 30 Januari 2018` - Pemrograman Website HTML + (Bonus CSS) Dasar 
+- [Materi 24: Pemrograman Website: HTML Basic Support Praktikum](#) | **ON PROGRESS!**
