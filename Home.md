@@ -26,9 +26,11 @@ Materi Pertemuan Ke-10 `Jum'at, 26 Januari 2018` - Mempersiapkan Tool untuk Memb
 - [Materi 17: Installasi Web Server](https://github.com/septiyadii/Course-of-Website/wiki/Materi-K:-Membangun-Web-Server-di-VM-Ubuntu-Server-16.04.03-LTS)
 - [Materi 18: Installasi FTP Server di VM](https://github.com/septiyadii/Course-of-Website/wiki/Materi-Q:-Installasi-FTP-Server-di-VM)
 - [Materi 19: Konfigurasi FTP Server di VM](https://github.com/septiyadii/Course-of-Website/wiki/Materi-R:-Konfigurasi-FTP-(File-Transfer-Protocol)-Server-di-VM)
-- [Materi 21: Membuat User untuk FTP (File Transfer Protocol) Akses Untuk User](https://github.com/septiyadii/Course-of-Website/wiki/Materi-S:-Membuat-User-untuk-FTP-(File-Transfer-Protocol)-Akses-Untuk-User)
-- [Materi 22: Menambah, Menghapus, Mengedit File dengan Remote FTP](https://github.com/septiyadii/Course-of-Website/wiki/Materi-T:-Menambah,-Menghapus,-Mengedit-File-dengan-Remote-FTP)
 
-Materi Pertemuan Ke-10 `Senin, 29 Januari 2018` - Pemrograman Website HTML + (Bonus CSS) Dasar
-- [Materi 23: Konfigurasi Folder Web Server di Tentukan Oleh Pengguna *SEDANG DIGARAP]()
-- [Materi 24: Struktur Bahasa Pemrograman HTML *BELUM ADA KONTENT]()
+Materi Pertemuan Ke-10 `Senin, 29 Januari 2018` - Konfigurasi Tambahan
+- [Materi 22: Menambah, Menghapus, Mengedit File dengan Remote FTP](https://github.com/septiyadii/Course-of-Website/wiki/Materi-T:-Menambah,-Menghapus,-Mengedit-File-dengan-Remote-FTP)
+- [Materi 23: Konfigurasi Folder Web Server di Tentukan Oleh Pengguna](https://github.com/septiyadii/Course-of-Website/wiki/Materi-U:-Konfigurasi-Folder-Web-Server-di-Tentukan-Oleh-Pengguna)
+- [Materi 21: Membuat User untuk FTP (File Transfer Protocol) Akses Untuk User](https://github.com/septiyadii/Course-of-Website/wiki/Materi-S:-Membuat-User-untuk-FTP-(File-Transfer-Protocol)-Akses-Untuk-User))
+
+Materi Pertemuan Ke-11 `Selasa, 30 Januari 2018` - Pemrograman Website HTML + (Bonus CSS) Dasar
+- [Materi 24: Pemrograman Website: HTML Basic Support Praktikum]()
