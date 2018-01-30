@@ -55,11 +55,13 @@ Next Dimateri Pemrograman Website ini kita akan mengenal basic dasar saja, untuk
 
 Dimana database ini kita akan kelola dengan code `pemrograman website` sederhana dari mulai `Create, Read, Update & Delete (CRUD)`, dalam hal ini siswa sudah mampu sebagai berikut:
 
-- Membuat `Virtual Server (VM)`
+- Membuat `Virtual Server (VM)` + Remote Server
 
 ![pic1](https://github.com/septiyadii/Course-of-Website/blob/master/img/syarat/pic1.png)
 
 ![pic1](https://github.com/septiyadii/Course-of-Website/blob/master/img/syarat/pic5.png)
+
+![pic1](https://github.com/septiyadii/Course-of-Website/blob/master/img/syarat/pic6.png)
 
 - Menginstall `Web Server (PHP, MySQL, Apache2 + Tambahan Library)`
 
@@ -67,8 +69,9 @@ Dimana database ini kita akan kelola dengan code `pemrograman website` sederhana
 
 ![pic1](https://github.com/septiyadii/Course-of-Website/blob/master/img/syarat/pic4.png)
 
-- Dapat `Me-remot` Folder `Latihan` pada `Virtual Server` dengan `FTP (File Transfer Protocol)`
+- Dapat `Me-remot` Folder `Latihan` pada `Virtual Server` dengan `FTP (File Transfer Protocol)`, serta Dapat Mengoperasikan `FileZilla` dengan Baik.
 
 ![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/syarat/pic2.png)
 
-- Dapat Mengoperasikan `FileZilla` dengan Baik dan Faham.
+### Penilaian Simple:
+Nilai tergantung dari `jumlah project` yang di kerjakan dan selesai dengan `management waktu` yang tepat.
