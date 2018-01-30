@@ -1,7 +1,7 @@
 <kbd>[Kembali Ke Halaman Utama WiKi](https://github.com/septiyadii/Course-of-Website/wiki)</kbd>
 
 # Emang, Membangun Website itu Mudah?
-Oke, sebelumnya pada materi sebelumnya sudah dibahas beberapa materi dasar untuk membangun webserver untuk support praktikum kali ini, untuk selanjutnya kita akan membuat website dengan dukungan teknologi HTML, CSS, dan digambung dengan Bahasa Pemrograman PHP, bukan hanya itu target pembelajaran kali ini adalah menampilkan database kedalam website yang sudah kita buat nantinya, dan database tersebut akan diolah secara interface dengan pengaturan atau pengelolaan secara langsung oleh developer kali ini:
+Oke, sebelumnya pada materi sebelumnya sudah dibahas beberapa materi dasar untuk membangun `webserver` untuk support `praktikum` kali ini, untuk selanjutnya kita akan membuat `website` dengan dukungan `teknologi HTML, CSS, dan digambung dengan Bahasa Pemrograman PHP`, bukan hanya itu `target pembelajaran` kali ini adalah `menampilkan database kedalam website` yang sudah kita buat nantinya, dan `database` tersebut akan `diolah` secara `interface` dengan pengaturan atau `pengelolaan secara langsung` oleh `developer` kali ini:
 
 ![](https://app.letscode.hu/img/letscodelogo190.png)
 
@@ -17,13 +17,13 @@ Pada dasarnya `struktur HTML` meng`interpretasikan` sebuah `tubuh`, misalkan sep
 
 ![pic1](https://github.com/septiyadii/Course-of-Website/blob/master/img/bag1/pic1.png)
 
-### Bag. 2: Contoh & `Penjelasan` dasar File Document dalam HTML
-Berikut penjelasan dari file struktur diatas dan code dalam dokument file HTML adalah sebagai berikut:
+### Bag. 2: Contoh & `Penjelasan` dasar File Document dalam `HTML`
+Berikut penjelasan dari `file struktur` diatas dan `code` dalam dokument `file HTML` adalah sebagai berikut:
 
 ![pic1](https://github.com/septiyadii/Course-of-Website/blob/master/img/bag1/pic2.png)
 
 **Definisi & Fungsi:**
-- Deklarasi `<! DOCTYPE html>` mendefinisikan dokumen ini menjadi HTML5
+- Deklarasi `<! DOCTYPE html>` mendefinisikan dokumen ini menjadi `HTML5`
 - Elemen `<html>` adalah elemen akar dari halaman HTML
 - Elemen `<head>` berisi informasi meta tentang dokumen
 - Elemen `<title>` menentukan judul untuk dokumen
