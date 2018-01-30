@@ -33,6 +33,9 @@ Pada `Juni 2004`, Zend merilis `PHP 5.0.` Dalam versi ini, inti dari `interprete
 Versi terbaru dan stabil dari bahasa pemograman PHP saat ini adalah `versi 7.0.16 dan 7.1.2` yang resmi dirilis pada tanggal `17 Februari 2017`.
 
 # CSS (Cascading Style Sheet)
+
+Sumber: [https://id.wikipedia.org/wiki/Cascading_Style_Sheets](https://id.wikipedia.org/wiki/Cascading_Style_Sheets)
+
 Merupakan aturan untuk `mengatur` beberapa komponen dalam `sebuah web` sehingga akan lebih `terstruktur` dan seragam. CSS bukan merupakan bahasa pemograman.
 
 Sama halnya `styles` dalam aplikasi pengolahan kata seperti `Microsoft Word` yang dapat mengatur beberapa `style`, misalnya `heading, subbab, bodytext, footer, images, dan style lainnya` untuk dapat digunakan bersama-sama dalam beberapa berkas (file). Pada umumnya `CSS` dipakai untuk memformat tampilan halaman web yang dibuat dengan bahasa `HTML` dan `XHTML`.
@@ -48,3 +51,24 @@ Next Dimateri Pemrograman Website ini kita akan mengenal basic dasar saja, untuk
 - HTML Basic
 - CSS Basic
 - PHP Basic
+- Database MySQL
+
+Dimana database ini kita akan kelola dengan code `pemrograman website` sederhana dari mulai `Create, Read, Update & Delete (CRUD)`, dalam hal ini siswa sudah mampu sebagai berikut:
+
+- Membuat `Virtual Server (VM)`
+
+![pic1](https://github.com/septiyadii/Course-of-Website/blob/master/img/syarat/pic1.png)
+
+![pic1](https://github.com/septiyadii/Course-of-Website/blob/master/img/syarat/pic5.png)
+
+- Menginstall `Web Server (PHP, MySQL, Apache2 + Tambahan Library)`
+
+![pic1](https://github.com/septiyadii/Course-of-Website/blob/master/img/syarat/pic3.png)
+
+![pic1](https://github.com/septiyadii/Course-of-Website/blob/master/img/syarat/pic4.png)
+
+- Dapat `Me-remot` Folder `Latihan` pada `Virtual Server` dengan `FTP (File Transfer Protocol)`
+
+![pic2](https://github.com/septiyadii/Course-of-Website/blob/master/img/syarat/pic2.png)
+
+- Dapat Mengoperasikan `FileZilla` dengan Baik dan Faham.
