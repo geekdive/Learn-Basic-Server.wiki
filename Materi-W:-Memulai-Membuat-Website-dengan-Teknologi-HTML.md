@@ -129,5 +129,5 @@ Sumber: [https://www.w3schools.com/html](https://www.w3schools.com/html)
 Done.
 
 ## Tugas
-Setelah cara diatas coba lakukan download aplikasi dan kemudian menginstallnya, dan tuangkan ke dalam tulisan, tulisan boleh di simpan di WiKi, Website atau Tulisan bentuk Softcopy dalam aplikasi Word.
+Setelah cara diatas coba praktikkan pembelajaran diatas dan kemudian coba implementasikan kedalam aplikasi webserver kamu, dan tuangkan ke dalam tulisan, tulisan boleh di simpan di WiKi, Website atau Tulisan bentuk Softcopy dalam aplikasi Word.
 - Dikumpulkan Paling Lambat **Besok** Pada Jam Pertama Kelas
