@@ -87,7 +87,7 @@ Kemudian buat kode dibawah ini
 <!DOCTYPE html>
 <html>
   <head>
-    <title>Page Title</title>
+    <title>PRAK-300118-LAT1</title>
   </head>
 
   <body>
