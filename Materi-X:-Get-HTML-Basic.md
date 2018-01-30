@@ -1,3 +1,4 @@
+<kbd>[Kembali Ke Halaman Utama WiKi](https://github.com/septiyadii/Course-of-Website/wiki)</kbd>
 # Get HTML Basic
 Sebelumnya kita sudah memulai `simple project` di awal latihan, selanjutnya kita coba memperdalamnya berikut pembahasannya:
 
@@ -162,3 +163,9 @@ If your team isn’t familiar with the languages you use, your iteration speed w
 `Result:`
 
 ![](https://github.com/septiyadii/Course-of-Website/blob/master/img/bag1/pic25.png)
+
+Done.
+
+## Tugas
+Setelah cara diatas coba praktikkan pembelajaran diatas dan kemudian coba implementasikan kedalam aplikasi webserver kamu, dan tuangkan ke dalam tulisan, tulisan boleh di simpan di WiKi, Website atau Tulisan bentuk Softcopy dalam aplikasi Word.
+- Dikumpulkan Paling Lambat **Besok** Pada Jam Pertama Kelas
