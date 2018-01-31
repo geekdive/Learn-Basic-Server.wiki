@@ -36,4 +36,4 @@ Materi Pertemuan Ke-11 `Selasa, 30 Januari 2018 - Jum'at, 02 Februari 2017` - Pe
 - [Materi 25: Pemrograman Website: HTML Basic Support Praktikum](https://github.com/septiyadii/Course-of-Website/wiki/Materi-V:-Pemrograman-Website-Introduce)
 - [Materi 26: Memulai Membuat Website dengan Teknologi HTML](https://github.com/septiyadii/Course-of-Website/wiki/Materi-W:-Memulai-Membuat-Website-dengan-Teknologi-HTML)
 - [Materi 27: Get HTML Basic](https://github.com/septiyadii/Course-of-Website/wiki/Materi-X:-Get-HTML-Basic)
-- [Materi 28: Get HTML Element & Atributs](https://github.com/septiyadii/Course-of-Website/wiki/Materi-X:-Get-HTML-Element-&-Atributs) | **ON PROGRESS**
+- [Materi 28: Get HTML Element & Atributs](https://github.com/septiyadii/Course-of-Website/wiki/Materi-X:-Get-HTML-Element-&-Atributs)
