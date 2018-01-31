@@ -164,7 +164,7 @@ If your team isn’t familiar with the languages you use, your iteration speed w
 
 ![](https://github.com/septiyadii/Course-of-Website/blob/master/img/bag1/pic25.png)
 
-Done.
+Done. Nah Tugas Akhirnya Bisa Dilihat Seperti Contoh Berikut: [Klik Link Ini](http://htmlpreview.github.io/?https://github.com/septiyadii/Course-of-Website/blob/master/project-latihan/PRAK-300118/LAT2/index.html)
 
 ## Tugas
 Setelah cara diatas coba praktikkan pembelajaran diatas dan kemudian coba implementasikan kedalam aplikasi webserver kamu, dan tuangkan ke dalam tulisan, tulisan boleh di simpan di WiKi, Website atau Tulisan bentuk Softcopy dalam aplikasi Word.
