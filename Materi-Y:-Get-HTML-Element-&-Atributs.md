@@ -1,3 +1,4 @@
+<kbd>[Kembali Ke Halaman Utama WiKi](https://github.com/septiyadii/Course-of-Website/wiki)</kbd>
 # Get HTML Element & Atributs
 Setelah `HTML Basic` selanjutnya kita akan Membahas beberapa `HTML Element & Atributs` dasar yang ada di HTML berikut:
 
