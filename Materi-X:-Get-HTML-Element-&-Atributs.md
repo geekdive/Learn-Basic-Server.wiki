@@ -12,8 +12,9 @@ Setelah `HTML Basic` selanjutnya kita akan Membahas beberapa `HTML Element & Atr
 - Mengenal `Atribut` pada HTML
 - Penggunaan `Atribut href`
 - Penggunaan `Atribut src`
-- Penggunaan `Atribut Widht & Height`
+- Penggunaan `Atribut widht & height`
 - Penggunaan `Atribut alt`
-- Penggunaan `Atribut 
+- Penggunaan `Atribut sytle`
+- Penggunaan `Atribut title`
 
 Berikut pembahasannya.
