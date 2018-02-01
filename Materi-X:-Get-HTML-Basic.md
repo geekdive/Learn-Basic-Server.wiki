@@ -181,6 +181,8 @@ Untuk menambahkan Icon pada Titlebar di Web browser kita hanya cukup menambahkan
 
 ```
 
+![](https://github.com/septiyadii/Course-of-Website/blob/master/img/bag2/pic2.png)
+
 Done. Nah Tugas Akhirnya Bisa Dilihat Seperti Contoh Berikut: [Klik Link Ini](http://htmlpreview.github.io/?https://github.com/septiyadii/Course-of-Website/blob/master/project-latihan/PRAK-300118/LAT2/index.html)
 
 ## Tugas
