@@ -30,7 +30,7 @@ Materi Pertemuan Ke-10 `Jum'at, 26 Januari 2018` - Mempersiapkan Tool untuk Memb
 Materi Pertemuan Ke-10 `Senin, 29 Januari 2018` - Konfigurasi Tambahan
 - [Materi 22: Menambah, Menghapus, Mengedit File dengan Remote FTP](https://github.com/septiyadii/Course-of-Website/wiki/Materi-T:-Menambah,-Menghapus,-Mengedit-File-dengan-Remote-FTP)
 - [Materi 23: Konfigurasi Folder Web Server di Tentukan Oleh Pengguna](https://github.com/septiyadii/Course-of-Website/wiki/Materi-U:-Konfigurasi-Folder-Web-Server-di-Tentukan-Oleh-Pengguna)
-- [Materi 24: Membuat User untuk FTP (File Transfer Protocol) Akses Untuk User ON PROGRESS `(SKIP)`](https://github.com/septiyadii/Course-of-Website/wiki/Materi-S:-Membuat-User-untuk-FTP-(File-Transfer-Protocol))
+- [Materi 24: Membuat User untuk FTP (File Transfer Protocol) Akses Untuk User ON PROGRESS `(DILEWAT AJA)`](https://github.com/septiyadii/Course-of-Website/wiki/Materi-S:-Membuat-User-untuk-FTP-(File-Transfer-Protocol))
 
 Materi Pertemuan Ke-11 `Selasa, 30 Januari 2018 - Jum'at, 02 Februari 2017` - Pemrograman Website HTML + (Bonus CSS) Dasar 
 - [Materi 25: Pemrograman Website: HTML Basic Support Praktikum](https://github.com/septiyadii/Course-of-Website/wiki/Materi-V:-Pemrograman-Website-Introduce)
