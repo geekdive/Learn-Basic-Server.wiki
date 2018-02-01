@@ -37,3 +37,18 @@ Materi Pertemuan Ke-11 `Selasa, 30 Januari 2018 - Jum'at, 02 Februari 2017` - Pe
 - [Materi 26: Memulai Membuat Website dengan Teknologi HTML](https://github.com/septiyadii/Course-of-Website/wiki/Materi-W:-Memulai-Membuat-Website-dengan-Teknologi-HTML)
 - [Materi 27: Get HTML Basic](https://github.com/septiyadii/Course-of-Website/wiki/Materi-X:-Get-HTML-Basic)
 - [Materi 28: Get HTML Element & Atributs](https://github.com/septiyadii/Course-of-Website/wiki/Materi-Y:-Get-HTML-Element-&-Atributs)
+
+<br>
+
+### List Quiz Materi Website:
+- Menulis Artikel Materi 1-23 Kecuali Materi 24 (`Dicicil Sampai Akhir Semester 2 Kelas X`)
+
+<br>
+
+### Target Materi Semester 2
+- Siswa Mampu Mengelola Website Sederhana Sendiri
+- Mampu Mengelola Database
+- Mempu Menampilkan Data ke Dalam Website
+- Siswa Memahami & Mampu mengelola Parsing Data dari Database
+- 
+
