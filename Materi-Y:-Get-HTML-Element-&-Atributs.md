@@ -4,22 +4,24 @@ Setelah `HTML Basic` selanjutnya kita akan Membahas beberapa `HTML Element & Atr
 
 ![](https://camo.githubusercontent.com/e00e66024aaae6d665bbebecf65eda24a6836aca/68747470733a2f2f6170702e6c657473636f64652e68752f696d672f6c657473636f64656c6f676f3139302e706e67)
 
-**List Pembahasan Materi Element:**
+**A. List Pembahasan Materi Element:**
 - Penggunaan `Elemen` pada HTML
 - Beberapa Hal yang Harus di Perhatikan dalam Penggunaan `Nested` pada Elemen HTML
 - Penggunaan & `Implementasi Element HTML` pada `File Dokumen HTML`
 
-**List Pembahasan Materi Atribut:**
+**B. List Pembahasan Materi Atribut:**
 - Mengenal `Atribut` pada HTML
 - Penggunaan `Atribut href`
 - Penggunaan `Atribut src`
 - Penggunaan `Atribut widht & height`
 - Penggunaan `Atribut alt`
 - Penggunaan `Atribut sytle`
+- Penggunaan `Atribut lang`
 - Penggunaan `Atribut title`
 
 Berikut pembahasannya.
 
+## A. List Pembahasan Materi Element
 ### Bag. 1: Penggunaan `Elemen` pada HTML
 - `Elemen HTML` biasanya terdiri dari `tag awal` dan `tag akhir`, dengan `konten` disisipkan di antaranya:
 - `<tagname>` Konten berjalan di sini **...** `</ tagname>`
@@ -134,6 +136,9 @@ Jangan pernah mengandalkan ini. Ini mungkin menghasilkan hasil dan / atau kesala
 - `Tag HTML` **tidak sensitif** huruf: `<P>` sama dengan `<p>`.
 - Standar HTML5 tidak memerlukan tag huruf kecil, namun `W3C` merekomendasikan `huruf kecil` dalam HTML, dan meminta huruf kecil untuk jenis dokumen yang lebih ketat seperti `XHTML`.
 
+<br>
+
+#### **Praktikum Bag. 1:**
 ----------------------------------------------------------------------------------------------------------------
 ### Tugas Praktikum!
 Buat file `index.html`, buat dengan ketentuan:
@@ -148,6 +153,194 @@ Jika tugas sudah selesai lakukan berikut:
 - `Simpan` File Tugas didalam folder tersebut
 - Pada file `index.html` tugas, sisipkan `Nama Lengkap, NIS, Kelas, Mata Pelajaran:` `(Praktikum Pemrograman Website`)
 ----------------------------------------------------------------------------------------------------------------
+
+<br>
+
+## B. List Pembahasan Materi Atribut<br>
+### Bag. 1: Mengenal `Atribut` pada HTML
+- Semua `elemen HTML` dapat memiliki `atribut`
+- `Atribut` memberikan `informasi` tambahan tentang `suatu elemen`
+- Atribut selalu `ditentukan pada tag awal`
+- Atribut biasanya datang dalam pasangan nama / nilai seperti: `name = "value"`
+
+`Sample Sourcecode`:
+```html
+
+<html>
+<body>
+
+<p align="center">This is a paragraph</p>
+<p>This is a paragraph</p>
+
+</body>
+</html>
+
+```
+
+### Bag. 2: Penggunaan `Atribut href`
+- `Tautan HTML` ditentukan dengan tag `<a>`. Alamat `link` ditentukan dalam atribut `href`:
+
+`Sample Sourcecode`:
+```html
+
+<html>
+<body>
+
+Contoh Link:<br>
+<li> <a href="https://github.com/septiyadii/">My Profile on GitHub</a>
+
+</body>
+</html>
+
+```
+
+### Bag. 3: Penggunaan `Atribut src`
+- `Gambar HTML` didefinisikan dengan tag `<img>`.
+- `Nama file` dari `sumber gambar` ditentukan dalam atribut `src`
+
+Sebelumnya pastikan directory `root` folder seperti berikut:
+
+```shell
+
+septiyadii@webserver:~/praktikumWEB/PRAK-01022018$ tree
+.
+└── img
+    └── address-512.png
+
+1 directory, 1 file
+septiyadii@webserver:~/praktikumWEB/PRAK-01022018$
+
+```
+
+`Sample Sourcecode`:
+```html
+
+<html>
+<body>
+
+Internet<br>
+<img src="img/address-512.png"/>
+
+</body>
+</html>
+
+```
+
+### Bag. 4: Penggunaan `Atribut widht & height`
+- `Gambar` dalam HTML memiliki seperangkat atribut `ukuran`, yang menentukan `lebar` dan `tinggi` gambar:
+- `Ukuran gambar` ditentukan dalam `piksel`: `width = "500"` berarti `lebar 500 piksel`.
+
+`Sample Sourcecode`:
+```html
+
+<html>
+<body>
+
+Internet<br>
+<img src="img/address-512.png" width="500" height="600"/>
+
+</body>
+</html>
+
+```
+
+### Bag. 5: Penggunaan `Atribut alt`
+- `Atribut alt` menentukan `teks alternatif` yang akan `digunakan`, bila `gambar tidak dapat ditampilkan`.
+- `Nilai atribut` bisa dibaca oleh pembaca layar. Dengan cara ini, seseorang `"mendengarkan"` ke halaman web, mis. Orang buta, bisa "mendengar" unsurnya.
+
+`Sample Sourcecode`:
+```html
+
+<html>
+<body>
+
+Internet<br>
+<img src="img/addess-512.png" alt="Internet URL"/>
+
+</body>
+</html>
+
+```
+
+### Bag. 6: Penggunaan `Atribut sytle`
+- `Atribut Style` digunakan untuk menentukan style `sebuah elemen`, seperti `warna, font, ukuran, dll`.
+
+`Sample Sourcecode`:
+```html
+
+<html>
+<body>
+
+Internet<br>
+<p style="color:red">Rabbaanii Islamic School Cikarang</p>
+
+</body>
+</html>
+
+```
+
+### Bag. 7: Penggunaan `Atribut lang`
+- Bahasa dokumen dapat dinyatakan dalam tag `<html>`.
+- Bahasa di`deklarasi`kan dengan `atribut lang`.
+- Mendeklarasikan `bahasa` penting untuk `aplikasi aksesibilitas` (pembaca layar) dan `mesin telusur`:
+
+`Sample Sourcecode`:
+```html
+
+<!DOCTYPE html>
+<html lang="en-US">
+<body>
+
+...
+
+</body>
+</html>
+
+```
+
+### Bag. 8: Penggunaan `Atribut title'
+- Di sini, `atribut judul` ditambahkan ke elemen `<p>`. Nilai atribut judul akan ditampilkan `sebagai tooltip` saat Anda `mengarahkan mouse` ke paragraf:`
+
+`Sample Sourcecode`:
+```html
+
+<!DOCTYPE html>
+<html lang="en-US">
+<body>
+
+<p title="I'm a tooltip">
+This is a paragraph.
+</p>
+
+</body>
+</html>
+
+```
+
+## Saran & Penggunaan `Lowercasae`
+- Standar `HTML5` tidak memerlukan nama `atribut huruf kecil`.
+- `Atribut judul` dapat ditulis dengan `huruf besar atau huruf kecil` seperti judul atau `TITLE`.
+- `W3C` merekomendasikan `huruf kecil dalam HTML`, dan meminta huruf kecil untuk jenis dokumen yang lebih ketat seperti XHTML.
+
+## Saran & Penggunaan `Quote Value Atribut`
+- `Standar HTML5` tidak memerlukan tanda kutip di sekitar nilai atribut.
+- `Atribut href`, yang ditunjukkan di atas, dapat ditulis sebagai:
+
+`Sample Sourcecode`:
+```html
+
+<a href=https://www.w3schools.com>
+
+```
+
+- `W3C merekomendasikan kutipan dalam HTML`, dan menuntut penawaran untuk jenis dokumen yang lebih ketat seperti `XHTML`. Terkadang perlu menggunakan tanda petik. Contoh ini tidak akan menampilkan atribut judul dengan benar, karena mengandung spasi:
+
+`Sample Sourcecode`:
+```html
+
+<p title=About W3Schools>
+
+```
 
 Done.
 
