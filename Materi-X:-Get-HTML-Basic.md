@@ -10,7 +10,7 @@ Sebelumnya kita sudah memulai `simple project` di awal latihan, selanjutnya kita
 - Penggunaan `Paragraph` pada HTML
 - Penggunaan `Link` pada HTML
 - Penggunaan `Gambar` pad HTML
-- Menambahkan `Title & Icon` pada `Titlebar` Web Browser
+- Menambahkan `icon` pada `Titlebar` Web Browser
 
 Berikut pembahasannya.
 
@@ -163,6 +163,23 @@ If your team isn’t familiar with the languages you use, your iteration speed w
 `Result:`
 
 ![](https://github.com/septiyadii/Course-of-Website/blob/master/img/bag1/pic25.png)
+
+### Bag. 6: Menambahkan `icon` pada `Titlebar` Web Browser
+Untuk menambahkan Icon pada Titlebar di Web browser kita hanya cukup menambahkan 
+
+```html
+
+...
+...
+...
+<head>
+<link rel="icon" type="image/gif/png" href="img/pavicon.png">
+</head>
+...
+...
+...
+
+```
 
 Done. Nah Tugas Akhirnya Bisa Dilihat Seperti Contoh Berikut: [Klik Link Ini](http://htmlpreview.github.io/?https://github.com/septiyadii/Course-of-Website/blob/master/project-latihan/PRAK-300118/LAT2/index.html)
 
