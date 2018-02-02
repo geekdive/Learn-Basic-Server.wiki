@@ -43,12 +43,3 @@ Materi Pertemuan Ke-11 `Selasa, 30 Januari 2018 - Jum'at, 02 Februari 2017` - Pe
 ### List Quiz Materi Website:
 - Menulis Artikel Materi 1-23 Kecuali Materi 24 (`Dicicil Sampai Akhir Semester 2 Kelas X`)
 
-<br>
-
-### Target Materi Semester 2
-- Siswa Mampu Mengelola Website Sederhana Sendiri
-- Mampu Mengelola Database
-- Mempu Menampilkan Data ke Dalam Website
-- Siswa Memahami & Mampu mengelola Parsing Data dari Database
-- 
-
