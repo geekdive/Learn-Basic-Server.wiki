@@ -43,8 +43,6 @@ Materi Lanjutan Pertemuan Ke-14 `Jum'at, 02 Februari 2017` - Pemrograman Website
 
 **Close Materi Untuk HTML Basic**
 
-<br>
-
 ### List Quiz Materi Website:
 - Menulis Artikel Materi 1-23 Kecuali Materi 24 (`Dicicil Sampai Akhir Semester 2 Kelas X`)
 
