@@ -1,4 +1,4 @@
-# Welcome to the Course-of-Website wiki!
+# Welcome to the Learn Basic Server wiki!
 Sebelum kita masuk ke tahap installasi dan memproses database dan lain sebagainya kita harus terlebih dahulu mempersiapkan terlebih dahulu material praktikum kita pada mata pelajaran kali ini, nah sebelumnya kita harus tahu terlebih dahulu apa itu Web Server, berikut bahasannya:
 
 ### Mata Pelajaran: `Pemrograman Database & Website`
